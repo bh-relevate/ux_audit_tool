@@ -15,10 +15,13 @@ desktop.ini
 *.log
 npm-debug.log*
 
-# Dependencies and build output (not used today, but handy if you add tooling later)
+# Dependencies and build output (cd scripts && npm install; ./package-skill.sh)
 node_modules/
 dist/
 .cache/
+
+# Client audit deliverables: keep these out of the repo
+examples/
 
 # Environment / secrets
 .env
