@@ -1,0 +1,30 @@
+# OS files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies and build output (not used today, but handy if you add tooling later)
+node_modules/
+dist/
+.cache/
+
+# Environment / secrets
+.env
+.env.*
+
+# Local test files (sample vectors, screenshots, scratch work)
+test-files/
+samples/
+*.tmp
